@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>명언 웹앱</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="card" aria-live="polite">
+        <h1 class="title">오늘의 명언</h1>
+        <blockquote id="quoteText" class="quote-text"></blockquote>
+        <p id="quoteAuthor" class="quote-author"></p>
+
+        <div class="actions">
+          <button id="newQuoteBtn" type="button">새 명언 보기</button>
+          <button id="themeToggleBtn" type="button" class="secondary">다크모드</button>
+        </div>
+      </section>
+
+      <section class="card form-card">
+        <h2 class="subtitle">명언 추가하기</h2>
+        <form id="quoteForm" class="quote-form">
+          <label for="quoteInput">명언</label>
+          <textarea
+            id="quoteInput"
+            name="quote"
+            rows="3"
+            placeholder="추가할 명언을 입력하세요"
+            required
+          ></textarea>
+
+          <label for="authorInput">저자</label>
+          <input
+            id="authorInput"
+            name="author"
+            type="text"
+            placeholder="저자 이름"
+            required
+          />
+
+          <button type="submit">명언 저장</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
